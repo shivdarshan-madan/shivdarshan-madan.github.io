@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivdarshan Madan | Software Engineer</title>
+<meta name="description" content="Shivdarshan Madan, Software Engineer in Bengaluru working across full-stack, FinTech and AI/ML.">
+<meta property="og:title" content="Shivdarshan Madan | Software Engineer">
+<meta property="og:description" content="Full-stack, FinTech and AI/ML. Projects, experience and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<nav>
+  <a href="#top" class="brand">Shivdarshan</a>
+  <div>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header id="top" class="wrap hero">
+  <div>
+    <h1>Shivdarshan Madan</h1>
+    <p class="typing">I build <span id="typed">full-stack apps</span><i></i></p>
+    <p class="intro">Software Engineer at Wells Fargo in Bengaluru, working across full-stack, FinTech and AI/ML.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" data-link="resume">Download resume</a>
+    </div>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 360 400" role="img" aria-label="Animated diagram of a question passing through retrieval and a LangGraph agent to an answer">
+      <path id="flow" class="edge" d="M180 45 C180 90 80 90 80 140 C80 195 180 185 180 235 C180 290 180 300 180 355"/>
+      <path class="edge loop" d="M180 235 C320 215 310 120 180 45"/>
+      <circle class="packet" r="7"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#flow"/></animateMotion></circle>
+      <g class="node" transform="translate(180 45)"><rect x="-70" y="-24" width="140" height="48" rx="24"/><text>Question</text></g>
+      <g class="node" transform="translate(80 140)"><rect x="-70" y="-24" width="140" height="48" rx="10"/><text>Retrieve</text></g>
+      <g class="node agent" transform="translate(180 235)"><rect x="-86" y="-28" width="172" height="56" rx="10"/><text>LangGraph agent</text></g>
+      <g class="node" transform="translate(180 355)"><rect x="-70" y="-24" width="140" height="48" rx="24"/><text>Answer</text></g>
+    </svg>
+    <figcaption>The idea behind my RAG chatbot</figcaption>
+  </figure>
+</header>
+
+<div class="marquees" aria-label="Technologies">
+  <div class="marquee"><ul><li>Java</li><li>Python</li><li>.NET</li><li>SQL</li><li>React</li><li>Angular</li></ul></div>
+  <div class="marquee reverse"><ul><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>RAG</li><li>LangGraph</li><li>Vision Transformers</li></ul></div>
+</div>
+
+<main>
+<section id="projects" class="wrap reveal">
+  <div class="bar">
+    <h2>Projects and research</h2>
+    <div class="arrows">
+      <button id="prev" aria-label="Previous project">&#8592;</button>
+      <button id="next" aria-label="Next project">&#8594;</button>
+    </div>
+  </div>
+  <div class="slider" id="slider" tabindex="0">
+    <article class="slide one">
+      <h3>RAG Chatbot</h3>
+      <p>A retrieval-augmented generation chatbot driven by a LangGraph agent.</p>
+      <p class="stack">Built with RAG and LangGraph</p>
+      <a class="btn" data-link="ragProject">View the code</a>
+    </article>
+    <article class="slide two">
+      <h3>Leaf Disease Detection</h3>
+      <p>Detecting plant leaf diseases from images with Vision Transformers. Published with IEEE.</p>
+      <p class="stack">Machine learning research</p>
+      <a class="btn" data-link="paper">Read the paper</a>
+    </article>
+  </div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section id="experience" class="wrap">
+  <h2>Experience and education</h2>
+  <ol class="timeline" id="timeline">
+    <li class="reveal">
+      <time>Aug 2024 to present</time>
+      <h3>Software Engineer, Wells Fargo</h3>
+      <p>Working across FinTech, AI/ML and full-stack development in Bengaluru.</p>
+      <!-- EDIT: add <p>Built [what] using [tech], which [result].</p> -->
+    </li>
+    <li class="reveal">
+      <time>May to Jun 2023</time>
+      <h3>Software Development Intern, Nuance Communications</h3>
+      <p>Pune</p>
+      <!-- EDIT: add one line about what you built -->
+    </li>
+    <li class="reveal">
+      <time>2020 to 2024</time>
+      <h3>B.Tech in Computer Science</h3>
+      <p>College of Engineering Pune</p>
+    </li>
+  </ol>
+</section>
+
+<section id="skills" class="wrap reveal">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>Languages</dt><dd>Java, Python, SQL</dd></div>
+    <div><dt>Frameworks</dt><dd>.NET, React, Angular</dd></div>
+    <div><dt>AI and ML</dt><dd>RAG, LangGraph, Vision Transformers</dd></div>
+    <div><dt>DevOps</dt><dd>Docker, Kubernetes, CI/CD</dd></div>
+  </dl>
+</section>
+
+<section id="contact" class="wrap reveal">
+  <h2>Get in touch</h2>
+  <div class="actions">
+    <a class="btn primary" data-link="email">Email me</a>
+    <a class="btn" data-link="linkedin">LinkedIn</a>
+    <a class="btn" data-link="github">GitHub</a>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">© 2026 Shivdarshan Madan</footer>
+<script src="script.js"></script>
+</body>
+</html>
